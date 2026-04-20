@@ -1,2 +1,2 @@
-# zvio-15-py-fenced
-zVaultIO Python Fenced for FBSD 15.0
+# py-fenced
+Fencing daemon for automatically managing persistent SCSI reservations
